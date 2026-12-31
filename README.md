@@ -163,7 +163,7 @@ scaffolded with specifications in their docstrings but not yet implemented.
    (2021). https://doi.org/10.1038/s41598-021-99875-9
 2. ICH Q1, Stability Testing of Drug Substances and Drug Products, adopted
    17 November 2026.
-3.Roberts, C. J. Therapeutic protein aggregation: mechanisms, design, 
-  and control. Trends in Biotechnology 32(7), 372–380 (2014). 
-  doi:10.1016/j.tibtech.2014.05.005
+3. Roberts, C. J. Therapeutic protein aggregation: mechanisms, design, and
+   control. *Trends in Biotechnology* **32**(7), 372–380 (2014).
+   doi:10.1016/j.tibtech.2014.05.005
 4. Rohatgi, A. WebPlotDigitizer. https://automeris.io
